@@ -46883,26 +46883,3 @@ logs/
 .DS_Store
 Thumbs.db
 *.tmp
-*.swp
-
-# ================================
-# IDE / Editor
-# ================================
-.vscode/
-.idea/
-*.sublime-project
-*.sublime-workspace
-
-# ================================
-# OS
-# ================================
-.DS_Store
-Thumbs.db
-Desktop.ini
-
-# ================================
-# Python Testing
-# ================================
-.pytest_cache/
-.coverage
-htmlcov/
